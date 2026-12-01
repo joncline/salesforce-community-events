@@ -135,7 +135,9 @@ const EVENT_OVERRIDES = {
   // Homepage anchors as of the last successful crawl (verified live through the
   // 2026-11-16 run). 2026-11-30: the site now serves an "Ochrona JDM Shield"
   // bot-verification page instead of markup, so the scan can no longer see
-  // #tickets/#sponsors and wiped both cells — pinned as last-known-good.
+  // #tickets/#sponsors and wiped both cells — pinned as last-known-good. The
+  // shield-hidden homepage may still show 2026-edition content, but the owner
+  // cross-verified the April 16, 2027 date from other sources — keep it.
   "Polish Dreamin' 2027": {
     date: "April 16, 2027",
     location: "Wroclaw, Poland",
