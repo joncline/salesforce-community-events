@@ -91,6 +91,7 @@ This calendar includes **55 Salesforce community events** for 2026-2027:
 Events with no current 2026-2027 edition planned. Listed for reference; check their sites for any future announcements.
 
 - **Dubai Dreamin'** - Last held 2025 | Dubai, United Arab Emirates | [Website](https://www.dubaidreamin.com/s/)
+- **Polish Dreamin'** - Last held March 20, 2026 | Wroclaw, Poland (Venue: Strefa Kultury Studenckiej) | [Website](https://dreamin.coffeeforce.pl/) · [LinkedIn](https://www.linkedin.com/company/coffeeforce/) (site serves a bot-check page; LinkedIn is the reachable info source)
 - **Test Dreamin'** | [Website](https://www.testdreamin.com/)
 - **Life Sciences Dreamin'** | [Website](https://lifesciencesdreamin.com/)
 - **Higher Ed Dreamin'** | [Website](https://highereddreamin.com/)
