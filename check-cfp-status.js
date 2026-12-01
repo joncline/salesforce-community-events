@@ -132,9 +132,15 @@ const EVENT_OVERRIDES = {
   "Architect Dreamin' Americas 2027": {
     cfpUrl: "https://architectdreamin.us/2027/speakers"
   },
+  // Homepage anchors as of the last successful crawl (verified live through the
+  // 2026-11-16 run). 2026-11-30: the site now serves an "Ochrona JDM Shield"
+  // bot-verification page instead of markup, so the scan can no longer see
+  // #tickets/#sponsors and wiped both cells — pinned as last-known-good.
   "Polish Dreamin' 2027": {
     date: "April 16, 2027",
-    location: "Wroclaw, Poland"
+    location: "Wroclaw, Poland",
+    ticketUrl: "https://dreamin.coffeeforce.pl#tickets",
+    sponsorUrl: "https://dreamin.coffeeforce.pl#sponsors"
   },
   // 2026-11-04 run fixes (each verified against the event site / announcements).
   // Seoul's real date is Nov 11, 2026 (Trailhead calendar + official LinkedIn
@@ -167,9 +173,12 @@ const EVENT_OVERRIDES = {
     // add a pin here only if their site copy changes.
   },
   // pakdreamin.com/call-for-speakers/ shows "open until August 24, 2026, 11:59 PM PKT"
-  // — already past, so pin the closed state instead of [OPEN].
+  // — already past, so pin the closed state instead of [OPEN]. sponsorUrl rides
+  // along via the roll-forward {...event} spread: the isPast scan picks it up at
+  // the "Override with known sponsor URL" step (verified live 2026-11-30).
   "Pakistan Dreamin' 2026": {
-    cfpStatus: "Closed — deadline August 24, 2026"
+    cfpStatus: "Closed — deadline August 24, 2026",
+    sponsorUrl: "https://www.pakdreamin.com/sponsors/"
   },
   // yeurdreamin.eu/sponsors/ is live and actively recruiting (Silver spots remain),
   // but the homepage scan stopped yielding it — pinned per the known-good-link rule.
