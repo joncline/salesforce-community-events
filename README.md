@@ -4,6 +4,8 @@ A comprehensive calendar of Salesforce community events, conferences, and Dreami
 
 > ⭐ **Like this resource?** Please star this repository to help increase visibility and help other Trailblazers discover it!
 
+> 🤖 **Maintained with open-source AI**: This repository is managed with [Ollama](https://ollama.com) running open-source models through [Pi](https://github.com/badlogic/pi-mono), the open-source coding agent that powers the weekly event and CFP status updates.
+
 ---
 
 ## 📣 Announcement for Dreamin' Event Organizers
